@@ -61,7 +61,7 @@ Set `BLURT_HOME` if you'd rather keep them somewhere else (a synced folder works
 
 Out of the box the title is the first few words of the transcript, minus the "uh" and "so". That works better than you'd expect.
 
-If you set `ANTHROPIC_API_KEY`, Blurt sends the transcript (text only, never audio) to Claude and gets back a proper 2-5 word title. It uses Haiku, so it's fast and costs basically nothing. `BLURT_MODEL` picks a different model.
+If you set `ANTHROPIC_API_KEY`, Blurt sends the transcript (text only, never audio) to Claude and gets back a proper 2-5 word title. It uses Haiku, so it's fast and cheap. The key is yours and the requests go straight to Anthropic under their terms. `BLURT_MODEL` picks a different model.
 
 ## About the speech recognition
 
@@ -92,6 +92,18 @@ The code is small: `ui.py` is the window, `hotkey.py` wraps `RegisterHotKey`, `a
 
 Issues and PRs welcome. If you're changing the UI, a screenshot in the PR helps.
 
+## Privacy
+
+Blurt has no server, no account and no analytics. Audio and transcripts stay on your disk. The only network request it ever makes is the optional title request described above, and only if you set an API key yourself.
+
+## Disclaimer
+
+Blurt records audio. Recording other people without their consent is illegal in some places, so check the rules where you live before you point it at a conversation.
+
+It's provided as is, without warranty of any kind (see the license). Back up anything you can't afford to lose.
+
+Not affiliated with or endorsed by Microsoft or Anthropic. Windows is a trademark of Microsoft Corporation, Claude is a trademark of Anthropic.
+
 ## License
 
-MIT
+[MIT](LICENSE)
